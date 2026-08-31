@@ -1,19 +1,104 @@
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: rgb(49, 49, 48);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
+    
+    background: linear-gradient( rgb(8, 33, 44), #043783);
+    
+    
     
 }
 
 .container {
-    border-radius: 0.5rem;
-    padding: 2rem;
-    background-color: whitesmoke;
+   
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.container h1 {
+    font-size: 3rem;
+    color: white;
+}
+
+.container h1  span:first-child {
+    color: rgb(15, 152, 231);
+}
+
+.container p {
+    font-size: 1rem;
+    color: gray;
+}
+
+
+
+.search-field {
+
+   background-color: rgb(47, 49, 49);
+   padding: 0 1.5rem;
+   border-radius: 2rem;
+   border: none;
+   
+}
+
+.search-field:focus-within {
+    outline: 1px solid rgb(15, 152, 231);
+  /* A negative value moves the outline inside the element */
+    outline-offset: -4px;
+}
+
+.search-field input {
+    color: whitesmoke;
+    font-size: 1rem;
+    background: none;
+    border: none;
+    width: 30rem;
+    min-height: 3rem;
+    
+}
+
+.search-field input:focus {
+  outline: none;
+}
+
+.search-field button {
+    border-radius: 1rem;
+    font-size: 1rem;
+    border: none;
+    min-height: 3rem;
+    background: none;
+    color: rgb(15, 152, 231);
+}
+
+
+h2 {
+    color: white;
+}
+
+.result-box h2 {
+
+    margin-bottom: 2rem;
+}
+
+footer {
+
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    padding: 1rem;
+}
+
+footer div a {
+    color: white;
+    font-size: 1.5rem;
 }
